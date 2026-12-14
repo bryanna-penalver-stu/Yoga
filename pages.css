@@ -1,0 +1,140 @@
+header{
+  position: fixed;
+  top: 0px;
+  left: 24px;
+  
+font-family: neue-haas-grotesk-text, sans-serif;
+font-weight: 700;
+font-style: normal;
+font-size: 90px;
+
+color: #232023;
+}
+
+ h1 {
+  position: fixed;
+  top: 66%;
+  right: -20px;
+  margin: 0;
+  font-size: 32px;
+  transform: translateY(-50%) rotate(90deg);
+
+  font-family: neue-haas-grotesk-text, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 66px;
+  
+  color: #232023;
+}
+
+body {
+  background-color: #F4F2F0;
+
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+  p {
+
+  color: #8D2545;
+  font-family: "neue-haas-grotesk-display", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 18px;
+  text-align: center;
+  position: fixed;
+  top: 175px;
+  left: 25px;
+  right: 25px;
+
+  }
+
+footer {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+font-family: neue-haas-grotesk-text, sans-serif;
+font-weight: 400;
+font-style: normal;
+font-size: 16px;
+
+color: #232023;
+
+}
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.burger {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 32px;
+  margin: 24px;
+  cursor: pointer;
+}
+
+.burger span {
+  width: 32px;
+  height: 3px;
+  background: transparent;
+}
+
+nav {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  background: #F4F2F0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+}
+
+.menu:hover nav {
+  opacity: 1;
+  visibility: visible;
+}
+
+nav a {
+  color: #8D2545;
+  font-family: Arial, sans-serif;
+  font-size: 40px;
+  text-decoration: none;
+}
+
+.yoga_styles {
+  display: flex;
+  flex-direction: right;
+  gap: 12px;
+}
+
+.yoga_styles {
+  position: fixed;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+
+.yoga_styles a {
+  color: #8D2545;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.yoga_styles a:hover {
+  text-decoration: underline;
+}
